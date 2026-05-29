@@ -31,21 +31,10 @@ initiatives for global enterprise clients (FinTech, Retail, and Hospitality).
 | **Methodologies & Tools** | Agile/Scrum, Sprint Management, Jira, Confluence, Git/GitHub |
 | **Languages & Frontend** | JavaScript (ES6+), Node.js, HTML5, CSS3, Tailwind CSS |
 | **Databases & Storage** | IndexedDB, LocalStorage, SQL, Relational/Non-Relational Concepts |
-| **Deployment & DevOps** | Vercel, Railway, CI/CD pipelines, Machine ID Locking & Licensing |
+| **Deployment & DevOps** | Vercel, CI/CD pipelines, Machine ID Locking & Licensing |
 
 ---
 
-## 📂 Featured Projects (Engineering & Architecture)
-
-*Here are a few technical initiatives I’ve designed and engineered from the ground up:*
-
-*   **Offline-First Dental CRM:** A localized healthcare management system featuring automated CRUD operations, rewards tracking, and 
-lightweight data persistence using IndexedDB.
-*   **Voice-to-Text Trading Analytics Log:** A specialized analytics engine built for financial markets to log qualitative trade data 
-via voice integration and calculate precise compounding metrics.
-*   **Micro-SaaS & Extensions:** Exploring lightweight, secure browser utilities optimized for client-side execution and IP protection.
-
----
 
 ## 🎯 What I Bring to a Team
 
