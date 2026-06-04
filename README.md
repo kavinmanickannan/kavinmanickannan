@@ -30,7 +30,7 @@ I spent 8 years at **Accenture** doing one thing well: keeping production system
 | Where | What I changed | Impact |
 |-------|----------------|--------|
 | 🏦 **Truist** (Investment Banking) | Built Splunk dashboards splitting system vs. user errors + threshold alerts | Caught issues *before* they became P1/P2 incidents |
-| 🛍️ **Chanel** (E-Commerce) | Replaced hourly manual page checks with Dynatrace synthetic monitoring | Routine monitoring effort dropped from ~15 min/hr to **under 5** |
+| 🛍️ **Chanel** (E-Commerce) | Replaced hourly manual page checks with Dynatrace synthetic monitoring | Routine monitoring effort dropped from ~15 min/hr to **under 5 min/hr** |
 | 🏨 **Marriott** (CIAM) | Validated full observability migration (AppDynamics + Sumo Logic → Dynatrace + Splunk) | Zero coverage gaps through the transition |
 | 🏨 **Marriott** (Profile Services) | Redesigned workflows from manual status-checks to alert-driven monitoring | Early detection during high-traffic release windows |
 
@@ -74,16 +74,6 @@ I spent 8 years at **Accenture** doing one thing well: keeping production system
 - ✅ **Professional Scrum Master I (PSM I)** — Scrum.org
 - 🔄 *In Progress:* **AWS Certified Cloud Practitioner**
 - 🔄 *In Progress:* **ITIL 4 Foundation**
-
----
-
-### 📊 GitHub Stats
-
-<!-- Replace "your-username" below with your actual GitHub username -->
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
 
 ---
 
