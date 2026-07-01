@@ -1,8 +1,7 @@
 <h1 align="center">Hi, I'm Kavin Manickannan 👋</h1>
 
  <p align="center">
-
-+  <b>Production Support, Observability & Reliability Engineer</b> &nbsp;•&nbsp; Keeping Java microservices alive across banking, e-commerce & hospitality
+ <b>Production Support, Observability & Reliability Engineer</b> &nbsp;•&nbsp; Keeping Java microservices alive across banking, e-commerce & hospitality
  </p>
 
 <p align="center">
@@ -20,8 +19,7 @@ I spent 8 years at **Accenture** doing one thing well: keeping production system
 - 🔭 I turn **reactive monitoring into proactive, alert-driven operations** — the kind that catches problems before a P1 bridge call ever opens.
 - 📊 I live in **Dynatrace, Splunk, AppDynamics & Sumo Logic**, building dashboards and synthetic checks that separate real signal from noise.
 - 🛠️ I own the full **incident lifecycle** — triage, RCA, MTTR reduction, post-mortems, and the permanent fixes that stop repeat incidents.
--- 🌱 Currently leveling up in **AWS & platform reliability** to go all-in on full-time SRE.
-+- 🌱 Currently expanding into **AWS & platform reliability engineering** — open to SRE, Platform Engineering, and Senior Ops roles.
+-  🌱 Currently expanding into **AWS & platform reliability engineering** — open to SRE, Platform Engineering, and Senior Ops roles.
 
 ---
 
@@ -90,5 +88,4 @@ I spent 8 years at **Accenture** doing one thing well: keeping production system
   </a>
 </p>
 
--<p align="center"><i>Open to full-time Site Reliability Engineering roles.</i></p>
-+<p align="center"><i>Open to full-time SRE / Platform Engineering / Senior Ops roles.</i></p>
+<p align="center"><i>Open to full-time SRE / Platform Engineering / Senior Ops roles.</i></p>
